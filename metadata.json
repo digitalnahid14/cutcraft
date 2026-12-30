@@ -1,0 +1,6 @@
+{
+  "name": "CutCraft Studio",
+  "description": "AI Junior Video Editor for Instagram Reels and YouTube Shorts with smart cuts, color grading, audio cleanup, dynamic subtitles, and animated graphics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
